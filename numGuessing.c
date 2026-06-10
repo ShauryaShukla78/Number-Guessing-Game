@@ -57,6 +57,3 @@ int main(){
     printf("\nThanks for playing!");
     return 0;
 }
-
-// gcc numGuessing.c -o numGuessing
-// .\numGuessing.exe
